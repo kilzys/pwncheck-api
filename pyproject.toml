@@ -1,0 +1,32 @@
+[project]
+name = "pwncheck-api"
+version = "0.1.0"
+description = "Personal breach-check API"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "F",    # Pyflakes
+    "I",    # Import sorting
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
